@@ -14,7 +14,7 @@ local DocSettings = require("docsettings")
 local Bg = require("zotero_bg")
 local Dav = require("zotero_webdav")
 
-local API = { version = "Zotero Atelier 2.0 fork v0.13 (2026-10-24)", fork = "0.6" }
+local API = { version = "Zotero Atelier 2.0 fork v0.13.1 (2026-12-02)", fork = "0.6" }
 -- what a sync that the user stopped reports
 API.CANCELLED = "Sync stopped."
 local ZOTERO_BASE_URL = "https://api.zotero.org"

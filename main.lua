@@ -286,13 +286,13 @@ function ZoteroBrowser:syncStateChanged(jobs)
         local function paint()
             self.status_pending = nil
             self.status_painted = os.time()
-            if self.title_bar and self.title_bar.setSubTitle then self.title_bar:setSubTitle(self:subtitle()) end
+            if self.title_bar and self.title_bar.setSubTitle then self.title_bar:setSubTitle(self:pathSubtitle()) end
         end
         if wait <= 0 or not self.sync_text then paint() else self.status_pending = true; UIManager:scheduleIn(wait, paint) end
     end
 end
 
-function ZoteroBrowser:subtitle()
+function ZoteroBrowser:pathSubtitle()
     local path = self:zPath()
     if self.sync_text then return self.sync_text .. "  ·  " .. path end
     return path
@@ -653,7 +653,7 @@ function ZoteroBrowser:zPath()
 end
 
 function ZoteroBrowser:setItems(items, subtitle)
-    self:switchItemTable("Zotero Browser", items, nil, nil, self:subtitle())
+    self:switchItemTable("Zotero Browser", items, nil, nil, self:pathSubtitle())
 end
 
 --- What a row shows besides its text. Collections are set in bold, with a

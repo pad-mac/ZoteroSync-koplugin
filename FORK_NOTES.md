@@ -1,8 +1,21 @@
 # Zotero Atelier — fork notes
 
 Source project: https://github.com/Atelier-Recherche/zoteroatelier.koplugin
-This fork: v0.13, 2026-10-24 (GPL-3.0, like the original).
+This fork: v0.13.1, 2026-12-02 (GPL-3.0, like the original).
 Repository and releases: https://github.com/pad-mac/ZoteroSync-koplugin
+
+## v0.13.1 — v0.13 did not start with debug logging on
+
+With KOReader's debug logging switched on (Developer options), v0.13 said
+"Zotero Atelier could not start": the browser had a function named like a
+field of KOReader's menu widget (its subtitle), and KOReader's debug checks
+refuse a function where they expect text. Renamed.
+
+Tested: KOReader v2026.07.1 started for real (file manager and reader), with
+and without debug logging, on a new data folder and on one written by v0.12:
+the plugin starts, the database is upgraded, the browser opens, every menu
+entry and sub-menu builds, the sort dialog, the sync indicator and the
+download dialog show.
 
 ## v0.13 — syncs in the background, faster; group libraries; sorting
 
